@@ -1,15 +1,15 @@
 {
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "apps": {
     "claude-code": {
-      "latest": "2.1.333",
-      "date": "2026-11-30",
+      "latest": "2.1.334",
+      "date": "2026-12-01",
       "source": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "components": {
         "gui": "2.1.300",
-        "cli": "2.1.333"
+        "cli": "2.1.334"
       },
-      "published_changelog_latest": "2.1.333"
+      "published_changelog_latest": "2.1.334"
     },
     "codex": {
       "latest": "26.1120",
@@ -17,12 +17,12 @@
       "source": "https://developers.openai.com/codex/changelog",
       "components": {
         "gui": "26.1120",
-        "cli": "0.172.0",
+        "cli": "0.173.0",
         "mobile": "1.2026.314"
       },
       "component_dates": {
         "gui": "2026-11-23",
-        "cli": "2026-11-24",
+        "cli": "2026-12-02",
         "mobile": "2026-11-18",
         "general": "2026-11-17"
       },
@@ -63,10 +63,10 @@
       },
       "prerelease_observations": {
         "cli": {
-          "version": "0.174.0-alpha.15",
-          "published_at": "2026-12-01T17:24Z",
-          "observed_on": "2026-12-02",
-          "source": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.15"
+          "version": "0.175.0-alpha.10",
+          "published_at": "2026-12-02T18:05Z",
+          "observed_on": "2026-12-03",
+          "source": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.10"
         }
       }
     },
@@ -107,8 +107,8 @@
           "source": "https://cursor.com/download"
         },
         "cli": {
-          "version": "2026.12.01-2cce722",
-          "observed_on": "2026-12-02",
+          "version": "2026.12.02-5c6ebdc",
+          "observed_on": "2026-12-03",
           "release_date": null,
           "source": "https://cursor.com/install"
         },
@@ -119,30 +119,30 @@
           "source": "https://prod.cursor.com/docs/release-notes"
         },
         "grok_build_cli": {
-          "version": "2.0.5",
-          "observed_on": "2026-12-02",
-          "release_date": "2026-11-30",
+          "version": "2.0.6",
+          "observed_on": "2026-12-03",
+          "release_date": "2026-12-01",
           "source": "https://grok.com/product/build/changelog"
         }
       }
     },
     "antigravity": {
-      "latest": "2.36.0",
-      "date": "2026-11-27",
+      "latest": "2.37.0",
+      "date": "2026-11-30",
       "source": "https://antigravity.google/changelog",
       "components": {
-        "gui": "2.36.0",
+        "gui": "2.37.0",
         "ide": "2.8.0",
         "cli": "2.0",
-        "cli_binary": "1.5.21",
+        "cli_binary": "1.5.22",
         "vscode_extension": "1.13.0",
         "visual_studio_extension": "1.0.261116.0"
       },
       "component_dates": {
-        "gui": "2026-11-27",
+        "gui": "2026-11-30",
         "ide": "2026-11-19",
         "cli": null,
-        "cli_binary": "2026-12-01",
+        "cli_binary": "2026-12-02",
         "vscode_extension": "2026-11-16",
         "visual_studio_extension": "2026-11-16"
       },
