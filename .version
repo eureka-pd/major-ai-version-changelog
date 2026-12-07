@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-08",
   "apps": {
     "claude-code": {
       "latest": "2.1.337",
@@ -59,14 +59,15 @@
         "gpt_5_5_retirement_effective": "2026-10-14",
         "composer_predictions": "2026-10-09",
         "gpt_6_1_terra": "2026-10-26",
-        "gpt_6_2_astra_sol": "2026-11-17"
+        "gpt_6_2_astra_sol": "2026-11-17",
+        "gpt_5_6_sol_terra_retirement": "2026-12-02"
       },
       "prerelease_observations": {
         "cli": {
-          "version": "0.176.0-alpha.25",
-          "published_at": "2026-12-06T07:32Z",
-          "observed_on": "2026-12-07",
-          "source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25"
+          "version": "0.176.0-alpha.35",
+          "published_at": "2026-12-07T14:10Z",
+          "observed_on": "2026-12-08",
+          "source": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35"
         }
       }
     },
